@@ -426,7 +426,15 @@
     #aba2027 .aba-voice cite { font-style: normal; font-size: 15px; }
     #aba2027 .aba-voices .aba-control { color: #FFFBF3; }
     #aba2027 .aba-voices .aba-controls { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); }
+
+/* Awards type, from the 2026 Awards guide: The Seasons is the brand font, Gilda Display stands in until the file is supplied; Montserrat second.
+   size-adjust keeps the headings at the size the layout was drawn for. To swap in The Seasons, change the first src below. */
+@font-face { font-family: "ABA Display"; src: url(https://fonts.gstatic.com/s/gildadisplay/v20/t5tmIRoYMoaYG0WEOh7HwMeR3T7Pr7GEch8.woff2) format("woff2"); font-weight: 400; font-display: swap; size-adjust: 74%; }
+#aba2027 { --font-display: "ABA Display", "Gilda Display", Georgia, "Times New Roman", serif; --font-text: Montserrat, "Helvetica Neue", Arial, sans-serif; --ivory: #FFFAF6; font-synthesis: none; }
+#aba2027 video::cue { font-family: Montserrat, Arial, sans-serif; }
 </style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
 </head>
 <body>
 <div id="aba2027">
