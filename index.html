@@ -463,6 +463,113 @@
 #aba2027 .aba-button > span:first-child { max-width: none; }
 #aba2027 .aba-button { padding-inline: 20px; letter-spacing: .15em; }
 #aba2027 .aba-voice { padding-bottom: 24px; }
+    /* ===== film hero and trophy pieces, 28 Nov ===== */
+    #aba2027 .aba-opener { padding-bottom: 34px; }
+    #aba2027 .aba-hero-film { max-width: none; margin: 0; }
+    #aba2027 .aba-hero-film .aba-video { width: 100%; height: min(66svh, 56.25vw); min-height: 292px; aspect-ratio: auto; object-fit: cover; background: transparent;
+      -webkit-mask-image: linear-gradient(transparent, #000 7%, #000 91%, transparent); mask-image: linear-gradient(transparent, #000 7%, #000 91%, transparent); }
+    #aba2027 .aba-hero-film.aba-full .aba-video { -webkit-mask-image: none; mask-image: none; object-fit: contain; background: #112E44; }
+    #aba2027 .aba-hero-film figcaption { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 20px; margin-top: 8px; color: #112E44; }
+    #aba2027 .aba-hero-film figcaption > .aba-caps { font-size: 9px; }
+    #aba2027 .aba-film-keys { display: flex; gap: 18px; flex-wrap: wrap; }
+    #aba2027 .aba-hero-film figcaption button { background: none; border: 0; border-bottom: 1px solid rgba(17,46,68,.4); border-radius: 0; color: #112E44 !important; min-height: 44px; padding: 0 2px; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+
+    #aba2027 .aba-lead { display: grid; grid-template-columns: minmax(0, 1.25fr) auto minmax(0, 1fr); align-items: center; gap: clamp(24px, 4vw, 64px); padding-block: 26px 10px; }
+    #aba2027 .aba-lead h1 { font-size: clamp(58px, 7.4vw, 120px); line-height: .9; }
+    #aba2027 .aba-lead-copy .aba-lede { margin-bottom: 24px !important; max-width: 36ch; }
+    #aba2027 .aba-lead-copy .aba-button { width: 100%; max-width: 410px; margin-bottom: 26px; }
+
+    #aba2027 .aba-award { display: grid; justify-items: center; flex: none; }
+    #aba2027 .aba-award img { display: block; width: auto; height: var(--tall, 200px); filter: drop-shadow(0 16px 14px rgba(120,40,80,.22)); }
+    #aba2027 .aba-award::after { content: ""; width: calc(var(--tall, 200px) * .56); height: 16px; margin-top: 2px; background: radial-gradient(ellipse, rgba(154,43,99,.34), rgba(212,182,180,.18) 48%, transparent 72%); }
+    #aba2027 .aba-award-lead { --tall: clamp(230px, 27vw, 390px); }
+
+    #aba2027 .aba-titled { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-bottom: 28px; }
+    #aba2027 .aba-titled > h2 { margin: 0 !important; min-width: 0; }
+    #aba2027 .aba-titled .aba-award { --tall: clamp(128px, 15vw, 220px); rotate: 5deg; }
+    #aba2027 .aba-titled-tall .aba-award { --tall: clamp(160px, 19vw, 280px); rotate: -5deg; }
+    #aba2027 .aba-titled-dark .aba-award img { filter: drop-shadow(0 0 22px rgba(255,170,205,.45)); }
+
+    #aba2027 .aba-trio { display: flex; justify-content: center; align-items: flex-end; gap: clamp(18px, 5vw, 56px); margin: 6px 0 26px; }
+    #aba2027 .aba-trio .aba-award { --tall: clamp(104px, 12vw, 170px); opacity: .82; }
+    #aba2027 .aba-trio .aba-award:nth-child(2) { --tall: clamp(160px, 19vw, 270px); opacity: 1; }
+
+    @media (max-width: 760px) {
+      #aba2027 .aba-hero-film .aba-video { height: 75vw; min-height: 0; }
+      #aba2027 .aba-hero-film.aba-full .aba-video { height: min(78svh, 177vw); }
+      #aba2027 .aba-lead { grid-template-columns: minmax(0, 1fr); text-align: center; justify-items: center; gap: 14px; padding-top: 18px; }
+      #aba2027 .aba-lead-title .aba-eyebrow { justify-content: center; }
+      #aba2027 .aba-award-lead { order: 3; --tall: 190px; }
+      #aba2027 .aba-lead-copy { order: 2; }
+      #aba2027 .aba-lead-copy .aba-lede { margin-inline: auto !important; }
+      #aba2027 .aba-lead-copy .aba-button { margin-inline: auto; }
+      #aba2027 .aba-lead-copy .aba-date { margin-inline: auto; }
+      #aba2027 .aba-lead h1 { font-size: clamp(54px, 17vw, 76px); }
+      #aba2027 .aba-titled { flex-direction: column-reverse; align-items: flex-start; gap: 10px; }
+      #aba2027 .aba-titled .aba-award { --tall: 128px; align-self: flex-end; margin-right: 12px; }
+      #aba2027 .aba-titled-tall .aba-award { --tall: 150px; align-self: flex-start; margin-left: 12px; }
+      #aba2027 .aba-titled-dark .aba-award { align-self: center; margin: 0; }
+    }
+    #aba2027 .aba-hero-film .aba-frame { padding: 0; background: none; box-shadow: none; }
+
+    /* ===== pink curtains and stardust, carried down the page ===== */
+    #aba2027 .aba-curtained { position: relative; isolation: isolate; --drape: clamp(24px, 13vw, 210px); }
+    #aba2027 .aba-curtained > .aba-drape { position: absolute; top: 0; width: var(--drape); height: min(100%, 860px); pointer-events: none; z-index: 0; background: top left / cover no-repeat url("media/tex/curtain-left.jpg");
+      -webkit-mask-image: linear-gradient(#000 76%, transparent), linear-gradient(90deg, #000 68%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(#000 76%, transparent), linear-gradient(90deg, #000 68%, transparent); mask-composite: intersect; }
+    #aba2027 .aba-curtained > .aba-drape-left { left: 0; }
+    #aba2027 .aba-curtained > .aba-drape-right { right: 0; background-image: url("media/tex/curtain-right.jpg"); background-position: top right;
+      -webkit-mask-image: linear-gradient(#000 76%, transparent), linear-gradient(270deg, #000 68%, transparent); mask-image: linear-gradient(#000 76%, transparent), linear-gradient(270deg, #000 68%, transparent); }
+    #aba2027 .aba-curtained > .aba-wrap { position: relative; z-index: 1; width: auto; max-width: min(1240px, calc(100% - 2 * var(--drape) - 8px)); margin-inline: auto; padding-inline: 0; }
+    #aba2027 .aba-curtained > .aba-cta { position: relative; z-index: 1; width: auto; margin-inline: auto; max-width: min(410px, calc(100% - 2 * var(--drape) - 8px)); }
+    #aba2027 .aba-curtained > .aba-dust { z-index: 0; opacity: .85;
+      background-image: radial-gradient(circle, #ff8fc4 0 1.4px, transparent 3px), radial-gradient(circle, rgba(255,196,220,.95) 0 2px, transparent 4px), radial-gradient(circle, rgba(255,255,255,.9) 0 .9px, transparent 2px); }
+    #aba2027 .aba-stageset { padding-block: 8px 20px; }
+    #aba2027 .aba-stageset > .aba-lead { gap: clamp(16px, 2.4vw, 40px); }
+    #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(52px, 5.6vw, 96px); }
+    @media (max-width: 760px) {
+      #aba2027 .aba-curtained { --drape: 30px; }
+      #aba2027 .aba-curtained > .aba-drape { width: 38px; }
+      #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(46px, 15vw, 68px); }
+    }
+    @media (min-width: 761px) and (max-width: 1100px) {
+      #aba2027 .aba-curtained { --drape: 8vw; }
+      #aba2027 .aba-stageset > .aba-lead { grid-template-columns: minmax(0, 1fr) auto; }
+      #aba2027 .aba-stageset .aba-lead-copy { grid-column: 1 / -1; }
+    }
+    #aba2027 .aba-curtained > .aba-dust, #aba2027 .aba-gallery > .aba-dust { z-index: 0; opacity: .92; background-image: url("media/tex/stardust.svg"), url("media/tex/stardust.svg"); background-size: 600px 900px, 390px 585px; background-position: 0 0, 170px 220px; animation: aba-stardust 46s linear infinite; }
+    @keyframes aba-stardust { from { background-position: 0 0, 170px 220px; } to { background-position: 0 900px, 170px 1390px; } }
+    #aba2027 .aba-gallery { position: relative; isolation: isolate; }
+    #aba2027 .aba-gallery > .aba-dust { z-index: -1; opacity: .6; }
+    #aba2027 .aba-voices { background-color: #112E44; }
+    #aba2027 .aba-curtained > .aba-drape-left { -webkit-mask-image: linear-gradient(transparent, #000 7%, #000 76%, transparent), linear-gradient(90deg, #000 68%, transparent); mask-image: linear-gradient(transparent, #000 7%, #000 76%, transparent), linear-gradient(90deg, #000 68%, transparent); }
+    #aba2027 .aba-curtained > .aba-drape-right { -webkit-mask-image: linear-gradient(transparent, #000 7%, #000 76%, transparent), linear-gradient(270deg, #000 68%, transparent); mask-image: linear-gradient(transparent, #000 7%, #000 76%, transparent), linear-gradient(270deg, #000 68%, transparent); }
+    #aba2027 .aba-hero-film .aba-video { object-position: 50% 32%; }
+    #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(48px, 4.8vw, 82px); }
+    @media (max-width: 760px) { #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(38px, 12.2vw, 60px); } }
+    @media (prefers-reduced-motion: reduce) { #aba2027 .aba-curtained > .aba-dust, #aba2027 .aba-gallery > .aba-dust { display: block; animation: none; } }
+    /* ===== navy leads, pink is the accent; portrait film shown whole on phones ===== */
+    #aba2027 .aba-opening { color: #FFFBF3; --ink: #FFFBF3; --muted: #D9DEE6; --line: rgba(212,182,180,.38); background: linear-gradient(rgba(12,34,54,.78), rgba(12,34,54,.86)), #112E44 url("media/tex/navy-velvet.jpg") center top / min(100%, 900px) auto; }
+    #aba2027 .aba-opening::after { display: none; }
+    #aba2027 .aba-opening :where(h1, p, time, span, a, i, .aba-eyebrow) { color: inherit; }
+    #aba2027 .aba-opening h1 em, #aba2027 .aba-opening .aba-eyebrow { color: #E7BDB9; }
+    #aba2027 .aba-opening .aba-date p { color: #D9DEE6; }
+    #aba2027 .aba-opening .aba-lead-copy .aba-button { background: #D4B6B4; border-color: #D4B6B4; color: #112E44; box-shadow: inset 0 0 0 4px #D4B6B4, inset 0 0 0 5px rgba(17,46,68,.45); }
+    #aba2027 .aba-opening .aba-lead-copy .aba-button :where(span, svg) { color: #112E44; }
+    #aba2027 .aba-opening .aba-hero-film figcaption { color: #E7BDB9; }
+    #aba2027 .aba-opening .aba-hero-film figcaption button { color: #FFFBF3 !important; border-bottom-color: rgba(212,182,180,.6); }
+    #aba2027 .aba-opening .aba-award img { filter: drop-shadow(0 0 24px rgba(255,170,205,.42)); }
+    #aba2027 .aba-join-open { background: #112E44; }
+    #aba2027 .aba-enquiry.aba-curtained { background: linear-gradient(rgba(12,34,54,.7), rgba(12,34,54,.82)), #112E44 url("media/tex/navy-velvet.jpg") center top / min(100%, 900px) auto; }
+    #aba2027 .aba-curtained > .aba-dust { opacity: .7; }
+    @media (max-width: 760px) {
+      #aba2027 .aba-hero-film .aba-video, #aba2027 .aba-hero-film.aba-full .aba-video { width: 100%; height: auto; aspect-ratio: 9 / 16; min-height: 0; object-fit: cover; object-position: 50% 50%; }
+      #aba2027 .aba-hero-film .aba-video { -webkit-mask-image: linear-gradient(transparent, #000 3%, #000 96%, transparent); mask-image: linear-gradient(transparent, #000 3%, #000 96%, transparent); }
+      #aba2027 .aba-hero-film.aba-full .aba-video { -webkit-mask-image: none; mask-image: none; }
+      #aba2027 .aba-hero-film figcaption { justify-content: center; text-align: center; }
+    }
+    #aba2027 .aba-stageset .aba-lead h1 { max-width: none; white-space: nowrap; font-size: clamp(48px, 4.6vw, 76px); }
+    @media (max-width: 760px) { #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(36px, 11.6vw, 58px); } }
+    #aba2027 .aba-voices .aba-cta .aba-button, #aba2027 .aba-road .aba-cta .aba-button, #aba2027 .aba-voices .aba-cta .aba-button :where(span, svg), #aba2027 .aba-road .aba-cta .aba-button :where(span, svg) { color: #112E44 !important; }
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
@@ -485,54 +592,33 @@
         </nav>
       </header>
     </div>
-      <section class="aba-wrap aba-hero" aria-labelledby="aba-title">
-        <div class="aba-hero-copy">
-          <p class="aba-eyebrow aba-caps">Category sponsorship · Sydney 2027</p>
-          <h1 id="aba-title">Be part of<br>their <em>moment.</em></h1>
-          <p class="aba-lede">Put your brand behind the clinics, practitioners and leaders raising the standard in Australian aesthetics.</p>
-          <a class="aba-button" href="mailto:nicole@aestheticcoach.com.au?subject=Aesthetic%20Business%20Awards%202027%20sponsorship%20prospectus"><span>Request the sponsorship prospectus</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
-          <div class="aba-date">
-            <time datetime="2027-04-30">Friday 30 April 2027</time>
-            <p>Crown Barangaroo Sydney · Pearl Ballroom</p>
+      <section class="aba-opener" aria-labelledby="aba-title">
+        <figure class="aba-screen aba-hero-film">
+          <div class="aba-frame"><video class="aba-video" muted loop playsinline preload="metadata" data-tall="media/film/film-tall.mp4" data-wide="media/film/film-wide.mp4" data-film-tall="media/film/film-tall.mp4" data-film-wide="media/film/film-wide.mp4" data-poster-tall="media/film/poster-tall.jpg" data-poster-wide="media/film/poster-wide.jpg" aria-label="Moments from a past Awards night"></video></div>
+          <figcaption class="aba-wrap"><span class="aba-caps">From a past Awards night</span><span class="aba-film-keys"><button type="button" class="aba-play">Play the film with sound</button><button type="button" class="aba-hold">Pause</button></span></figcaption>
+        </figure>
+        <div class="aba-stageset aba-curtained"><span class="aba-drape aba-drape-left" aria-hidden="true"></span><span class="aba-drape aba-drape-right" aria-hidden="true"></span><span class="aba-dust" aria-hidden="true"></span><div class="aba-wrap aba-lead">
+          <div class="aba-lead-title">
+            <p class="aba-eyebrow aba-caps">Category sponsorship · Sydney 2027</p>
+            <h1 id="aba-title">Be part of<br>their <em>moment.</em></h1>
+          </div>
+          <span class="aba-award aba-award-lead" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" decoding="async"></span>
+          <div class="aba-lead-copy">
+            <p class="aba-lede">Put your brand behind the clinics, practitioners and leaders raising the standard in Australian aesthetics.</p>
+            <a class="aba-button" href="mailto:nicole@aestheticcoach.com.au?subject=Aesthetic%20Business%20Awards%202027%20sponsorship%20prospectus"><span>Request the sponsorship prospectus</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
+            <div class="aba-date">
+              <time datetime="2027-04-30">Friday 30 April 2027</time>
+              <p>Crown Barangaroo Sydney · Pearl Ballroom</p>
+            </div>
           </div>
         </div>
-        <figure class="aba-trophy-figure" id="aba-trophy-figure">
-          <div class="aba-trophy-stage">
-            <span class="aba-dust" aria-hidden="true"></span>
-            <!-- SVG uses the PNG's actual alpha, including soft edges. The sweep
-                 is restricted to the crystal, above the plinth. No CSS URL mask
-                 is needed, so the effect also works from a local file URL. -->
-            <svg class="aba-trophy" viewBox="260 36 480 1460" width="480" height="1460" role="img" aria-labelledby="aba-trophy-title">
-              <title id="aba-trophy-title">The pink crystal Aesthetic Business Awards trophy</title>
-              <defs>
-                <mask id="aba-trophy-alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1536" style="mask-type: alpha">
-                  <image href="media/awards/trophy.png" width="1024" height="1536"/>
-                </mask>
-                <clipPath id="aba-crystal-clip"><path d="M0 0H1024V1240H0Z"/></clipPath>
-                <linearGradient id="aba-light-sweep" x1="0" x2="0.35" y1="0" y2="1">
-                  <stop offset="0" stop-color="#FFFBF3" stop-opacity="0"/>
-                  <stop offset=".46" stop-color="#FFFBF3" stop-opacity="0"/>
-                  <stop offset=".5" stop-color="#FFFBF3" stop-opacity=".9"/>
-                  <stop offset=".56" stop-color="#FFFBF3" stop-opacity="0"/>
-                  <stop offset="1" stop-color="#FFFBF3" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <image href="media/awards/trophy.png" width="1024" height="1536"/>
-              <g mask="url(#aba-trophy-alpha)" clip-path="url(#aba-crystal-clip)" aria-hidden="true">
-                <rect class="aba-sweep" x="250" y="0" width="520" height="700" fill="url(#aba-light-sweep)"/>
-                <path class="aba-glint" d="M475 128l2 14 12 2-12 2-2 14-2-14-12-2 12-2Z" fill="#FFFBF3"/>
-                <path class="aba-glint aba-glint-second" d="M584 350l2 12 10 2-10 2-2 12-2-12-10-2 10-2Z" fill="#FFFBF3"/>
-              </g>
-            </svg>
-          </div>
-          <figcaption class="aba-trophy-caption"><span class="aba-caps">A moment of recognition</span><button class="aba-motion" type="button" aria-pressed="false" aria-label="Pause trophy animation" hidden>Pause motion</button></figcaption>
-        </figure>
+      </div>
       </section>
       <div class="aba-wrap"><div class="aba-edition aba-caps"><span>Aesthetic Business Awards</span><span>Recognition. Connection. Celebration.</span></div></div>
   </div>
   <div class="aba-join aba-join-open" aria-hidden="true"><i></i><span class="aba-medal"><img data-spin="0.12" src="media/abm-seal-slate.png" alt="" width="132" height="132"></span><i></i></div>
 
-      <section class="aba-section aba-voices" aria-labelledby="aba-voices-title">
+    <section class="aba-section aba-voices aba-curtained" aria-labelledby="aba-voices-title"><span class="aba-drape aba-drape-left" aria-hidden="true"></span><span class="aba-drape aba-drape-right" aria-hidden="true"></span><span class="aba-dust" aria-hidden="true"></span>
     <div class="aba-wrap">
       <p class="aba-eyebrow aba-caps">Sponsors and exhibitors · Perth 2026</p>
       <h2 id="aba-voices-title">Hear it from our<br><em>past sponsors.</em></h2>
@@ -619,24 +705,13 @@
     <div class="aba-cta"><a class="aba-button" href="mailto:nicole@aestheticcoach.com.au?subject=Aesthetic%20Business%20Awards%202027%20sponsorship%20prospectus"><span>Request the sponsorship prospectus</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a></div>
   </section>
 
-  <section class="aba-cinema" aria-labelledby="aba-film-title">
-    <div class="aba-wrap">
-      <p class="aba-eyebrow aba-caps">From a past Awards night</p>
-      <h2 id="aba-film-title">Watch the room <em>light up.</em></h2>
-      <figure class="aba-screen">
-        <div class="aba-frame"><video class="aba-video" muted loop playsinline preload="metadata" data-tall="media/film/loop-tall.mp4" data-wide="media/film/loop-wide.mp4" data-film-tall="media/film/film-tall.mp4" data-film-wide="media/film/film-wide.mp4" data-poster-tall="media/film/poster-tall.jpg" data-poster-wide="media/film/poster-wide.jpg" aria-label="Moments from the Awards night"></video></div>
-        <figcaption><button type="button" class="aba-button aba-play">Play the film with sound</button><button type="button" class="aba-hold">Pause</button></figcaption>
-      </figure>
-    </div>
-  </section>
-
   <section class="aba-section aba-why aba-tex" id="aba-partnership" aria-labelledby="aba-why-title">
     
     <div class="aba-wrap">
       <div class="aba-why-layout">
         <div class="aba-why-copy">
           <p class="aba-eyebrow aba-caps">01 · Why sponsor an award</p>
-          <h2 id="aba-why-title">Put your name<br>behind <em>excellence.</em></h2>
+          <div class="aba-titled aba-titled-light"><h2 id="aba-why-title">Put your name<br>behind <em>excellence.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div>
           <p class="aba-lede">Their work deserves recognition.<br>Your brand can help make it happen.</p>
           <div class="aba-copy">
             <p>Category sponsorship connects your brand with that recognition, placing it in front of the clinic owners, practitioners and decision-makers shaping the industry.</p>
@@ -702,7 +777,7 @@
     <section class="aba-section aba-road" aria-labelledby="aba-road-title">
       
       <div class="aba-wrap aba-road-layout">
-        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · The road to the night</p><h2 id="aba-road-title">The work.<br>The anticipation.<br><em>The moment.</em></h2><p class="aba-copy">The 2027 Awards journey leads to Sydney, where the industry comes together to celebrate.</p></div>
+        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · The road to the night</p><div class="aba-titled aba-titled-tall"><h2 id="aba-road-title">The work.<br>The anticipation.<br><em>The moment.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div><p class="aba-copy">The 2027 Awards journey leads to Sydney, where the industry comes together to celebrate.</p></div>
         <ol class="aba-timeline">
           <li><i aria-hidden="true"></i><div><time datetime="2026-09-01">1 September 2026</time><p class="aba-caps">Entries opened</p></div></li>
           <li><i aria-hidden="true"></i><div><time datetime="2027-03-12">12 March 2027</time><p class="aba-caps">Entries close</p></div></li>
@@ -715,9 +790,9 @@
 
     <div class="aba-portrait-band"><div class="aba-wrap aba-portraits"><figure class="aba-framed aba-framed-left"><div class="aba-frame"><img src="media/awards/awards-193.jpg" width="1024" height="1536" alt="A guest in a blush gown laughing as they walk the red carpet" loading="lazy" decoding="async"></div><figcaption>The arrival</figcaption></figure><figure class="aba-framed aba-framed-right"><div class="aba-frame"><img src="media/awards/awards-473.jpg" width="1024" height="1536" alt="A guest in a black gown holding a trophy aloft at the Awards arch" loading="lazy" decoding="async"></div><figcaption>The moment</figcaption></figure></div></div>
 
-    <section class="aba-section aba-gallery" id="aba-night" aria-labelledby="aba-night-title">
+    <section class="aba-section aba-gallery" id="aba-night" aria-labelledby="aba-night-title"><span class="aba-dust" aria-hidden="true"></span>
       <div class="aba-wrap">
-        <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
+        <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><div class="aba-titled aba-titled-dark"><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
         <div class="aba-carousel" data-carousel="Moments from the Awards" role="region" aria-label="Moments from the Awards">
           <div class="aba-slides" id="aba-night-slides">
             <figure class="aba-slide" data-slide data-title="The joy of being here">
@@ -831,11 +906,11 @@
   </figure>
 
   <div class="aba-join aba-join-open" aria-hidden="true"><i></i><span class="aba-medal"><img data-spin="0.12" src="media/abm-seal-slate.png" alt="" width="132" height="132"></span><i></i></div>
-  <section class="aba-section aba-enquiry aba-tex" id="aba-enquiry" aria-labelledby="aba-enquiry-title">
+  <section class="aba-section aba-enquiry aba-tex aba-curtained" id="aba-enquiry" aria-labelledby="aba-enquiry-title"><span class="aba-drape aba-drape-left" aria-hidden="true"></span><span class="aba-drape aba-drape-right" aria-hidden="true"></span><span class="aba-dust" aria-hidden="true"></span>
     <div class="aba-wrap"><figure class="aba-winner"><div class="aba-frame"><img src="media/awards/awards-336.jpg" width="1024" height="683" alt="Three friends celebrating with a pink crystal winner trophy" loading="lazy" decoding="async"></div></figure><div class="aba-enquiry-panel">
       <img class="aba-seal" data-spin="0.12" src="media/abm-seal-slate.png" width="98" height="98" alt="Aesthetic Business Masters seal" loading="lazy" decoding="async">
       <p class="aba-eyebrow aba-caps">Aesthetic Business Awards 2027</p>
-      <h2 id="aba-enquiry-title">Put your brand<br>behind <em>their moment.</em></h2>
+      <div class="aba-trio" aria-hidden="true"><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div><h2 id="aba-enquiry-title">Put your brand<br>behind <em>their moment.</em></h2>
       <p class="aba-copy">Let’s find where your brand belongs in the 2027 Awards. Request the sponsorship prospectus from Nicole to begin.</p>
       <a class="aba-button" href="mailto:nicole@aestheticcoach.com.au?subject=Aesthetic%20Business%20Awards%202027%20sponsorship%20prospectus"><span>Request the sponsorship prospectus</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
       <p class="aba-contact">Nicole · <a class="aba-link" href="mailto:nicole@aestheticcoach.com.au">nicole@aestheticcoach.com.au</a></p>
@@ -968,11 +1043,13 @@
   load();
   const label = () => { hold.textContent = v.paused ? 'Play' : 'Pause'; };
   v.addEventListener('play', label); v.addEventListener('pause', label); label();
+  const film = v.closest('.aba-screen');
   play.addEventListener('click', () => {
     full = !full;
     v.loop = !full; v.muted = !full; v.controls = full;
+    film.classList.toggle('aba-full', full);
     v.src = v.dataset[(full ? 'film' + tall : tall.toLowerCase())];
-    play.textContent = full ? 'Back to the highlights' : 'Play the film with sound';
+    play.textContent = full ? 'Back to silent' : 'Play the film with sound';
     hold.hidden = full; held = false; v.play().catch(() => {});
   });
   hold.addEventListener('click', () => { if (v.paused) { held = false; v.play().catch(() => {}); } else { held = true; v.pause(); } });
