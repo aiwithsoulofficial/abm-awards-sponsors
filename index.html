@@ -586,6 +586,35 @@
 
     /* the real stacked Awards logo at the top of the Save your seat panel, still (4 Dec) */
     #aba2027 .aba-panel-logo { display: block; width: clamp(190px, 58%, 300px); height: auto; margin: 0 auto 26px; }
+
+    /* winner quote at the top of 04, the night itself (4 Dec) */
+    #aba2027 .aba-pull { max-width: 760px; margin: 0 auto clamp(56px, 8vw, 96px); text-align: center; color: #FFFAF6; }
+    #aba2027 .aba-pull-mark { display: block; font-family: var(--font-display); font-size: clamp(64px, 9vw, 96px); line-height: .6; color: #D4B6B4; height: .45em; }
+    #aba2027 .aba-pull blockquote { margin: 0; }
+    #aba2027 .aba-pull blockquote p { margin: 0; font-family: var(--font-display); font-weight: 400; font-style: italic; font-size: clamp(30px, 4.6vw, 48px); line-height: 1.12; color: #FFFAF6; }
+    #aba2027 .aba-pull figcaption { margin-top: 26px; display: grid; gap: 8px; justify-items: center; }
+    #aba2027 .aba-pull-name { font-family: var(--font-display); font-size: clamp(20px, 2.4vw, 24px); color: #FFFAF6; }
+    #aba2027 .aba-pull figcaption .aba-caps { font-family: Montserrat, Arial, sans-serif; font-size: 11px; letter-spacing: .22em; color: #D4B6B4; }
+
+    /* pink velvet fading into navy velvet, Awards seal turning on top, no disc (4 Dec) */
+    #aba2027 .aba-join.aba-blend { position: relative; isolation: isolate; display: grid; place-items: center; min-height: clamp(300px, 36vw, 440px); padding: 0; overflow: hidden;
+      background: url("media/tex/navy-velvet.jpg") center bottom / min(100%, 900px) auto repeat; }
+    #aba2027 .aba-join.aba-blend::before { content: ""; position: absolute; inset: 0; z-index: -2; background: rgba(14,38,58,.72); }
+    #aba2027 .aba-join.aba-blend::after { content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(rgba(244,226,220,.55), rgba(228,200,196,.18)), url("media/tex/rose-velvet.jpg") center bottom / cover;
+      -webkit-mask-image: linear-gradient(#000 0%, #000 12%, transparent 82%); mask-image: linear-gradient(#000 0%, #000 12%, transparent 82%); }
+    #aba2027 .aba-blend-seal { width: clamp(150px, 19vw, 220px); height: auto; will-change: transform; }
+
+    /* hero: the stacked Awards logo, still (4 Dec) */
+    #aba2027 .aba-award-lead .aba-hero-logo { width: clamp(220px, 26vw, 340px); height: auto; filter: none; }
+    /* pink velvet fades to navy, seal on a plain navy band, navy velvet fades back in: no seams (4 Dec) */
+    #aba2027 .aba-inclusions { position: relative; }
+    #aba2027 .aba-inclusions::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: min(42%, 420px); z-index: 0; pointer-events: none; background: linear-gradient(rgba(25,44,60,0), #192C3C); }
+    #aba2027 .aba-inclusions > * { position: relative; z-index: 1; }
+    #aba2027 .aba-join.aba-blend { background: #192C3C; min-height: clamp(240px, 28vw, 340px); }
+    #aba2027 .aba-join.aba-blend::before, #aba2027 .aba-join.aba-blend::after { content: none; }
+    #aba2027 .aba-night-ground { position: relative; }
+    #aba2027 .aba-night-ground > .aba-blend-in { position: absolute; left: 0; right: 0; top: 0; height: clamp(160px, 22vw, 280px); z-index: 0; pointer-events: none; background: linear-gradient(#192C3C, rgba(25,44,60,0)); }
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
@@ -618,7 +647,7 @@
             <p class="aba-eyebrow aba-caps">The Awards Gala · Sydney 2027</p>
             <h1 id="aba-title">Be there for<br>their <em>moment.</em></h1>
           </div>
-          <span class="aba-award aba-award-lead aba-logo" aria-hidden="true"><img data-spin="0.12" src="media/awards/awards-seal-white.webp?v=2" width="400" height="400" alt="" decoding="async"></span>
+          <span class="aba-award aba-award-lead aba-logo"><img class="aba-hero-logo" src="media/awards/awards-logo-stacked-cream.webp" width="800" height="706" alt="Aesthetic Business Awards" decoding="async"></span>
           <div class="aba-lead-copy">
             <p class="aba-lede">A black tie evening celebrating the clinics, practitioners and leaders doing exceptional work in aesthetics.</p>
             <a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
@@ -632,7 +661,6 @@
       </section>
       <div class="aba-wrap"><div class="aba-edition aba-caps"><span>Aesthetic Business Awards</span><span>Recognition. Connection. Celebration.</span></div></div>
   </div>
-  <div class="aba-join aba-join-open" aria-hidden="true"><i></i><span class="aba-spark"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M12 0C12.8 7.6 16.4 11.2 24 12 16.4 12.8 12.8 16.4 12 24 11.2 16.4 7.6 12.8 0 12 7.6 11.2 11.2 7.6 12 0Z" fill="currentColor"/></svg></span><i></i></div>
 
     
 
@@ -642,7 +670,7 @@
       <div class="aba-why-layout">
         <div class="aba-why-copy">
           <p class="aba-eyebrow aba-caps">01 · Your night</p>
-          <div class="aba-titled aba-titled-light"><h2 id="aba-why-title">A night worth<br><em>dressing for.</em></h2></div>
+          <div class="aba-titled aba-titled-light"><h2 id="aba-why-title">A night worth<br><em>dressing up for.</em></h2></div>
           <p class="aba-lede">Black tie.<br>Champagne on arrival.</p>
           <div class="aba-copy">
             <p>Red carpet photo moments, a gourmet three-course meal, live entertainment, the formal awards presentation and a networking soirée.</p>
@@ -699,9 +727,9 @@
     </div>
     <div class="aba-cta"><a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a></div>
   </section>
-  <div class="aba-join aba-join-todark" aria-hidden="true"><i></i><span class="aba-spark"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M12 0C12.8 7.6 16.4 11.2 24 12 16.4 12.8 12.8 16.4 12 24 11.2 16.4 7.6 12.8 0 12 7.6 11.2 11.2 7.6 12 0Z" fill="currentColor"/></svg></span><i></i></div>
+  <div class="aba-join aba-join-todark aba-blend" aria-hidden="true"><img class="aba-blend-seal" data-spin="0.12" src="media/awards/awards-seal-white.webp?v=2" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
 
-  <div class="aba-night-ground">
+  <div class="aba-night-ground"><span class="aba-blend-in" aria-hidden="true"></span>
     <section class="aba-section aba-road" aria-labelledby="aba-road-title">
       
       <div class="aba-wrap aba-road-layout">
@@ -721,6 +749,11 @@
 
     <section class="aba-section aba-gallery" id="aba-night" aria-labelledby="aba-night-title"><span class="aba-dust" aria-hidden="true"></span>
       <div class="aba-wrap">
+        <figure class="aba-pull">
+          <span class="aba-pull-mark" aria-hidden="true">&ldquo;</span>
+          <blockquote><p>Being recognised on a national stage means so much to us.</p></blockquote>
+          <figcaption><span class="aba-pull-name">Jessica O&rsquo;Sullivan</span><span class="aba-caps">Skinsational Cosmetic Nursing Clinic, Wangaratta</span><span class="aba-caps">Best Clinic Culture and Best Event, 2026</span></figcaption>
+        </figure>
         <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><div class="aba-titled aba-titled-dark"><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2></div></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
         <div class="aba-carousel" data-carousel="Moments from the Awards" role="region" aria-label="Moments from the Awards">
           <div class="aba-slides" id="aba-night-slides">
