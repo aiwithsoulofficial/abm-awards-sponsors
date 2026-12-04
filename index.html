@@ -571,6 +571,13 @@
     @media (max-width: 760px) { #aba2027 .aba-stageset .aba-lead h1 { font-size: clamp(36px, 11.6vw, 58px); } }
     #aba2027 .aba-voices .aba-cta .aba-button, #aba2027 .aba-road .aba-cta .aba-button, #aba2027 .aba-voices .aba-cta .aba-button :where(span, svg), #aba2027 .aba-road .aba-cta .aba-button :where(span, svg) { color: #112E44 !important; }
 #aba2027 .aba-enter { margin: 18px 0 0; font-size: 13px; } #aba2027 .aba-enter a { display: inline-block; padding-block: 10px; }
+
+    /* ===== spinning Awards seal in place of the trophy, 4 Dec ===== */
+    #aba2027 .aba-logo, #aba2027 .aba-titled .aba-logo, #aba2027 .aba-titled-tall .aba-logo { rotate: none; }
+    #aba2027 .aba-logo::after { display: none; }
+    #aba2027 .aba-logo img { height: auto; width: calc(var(--tall, 200px) * .66); aspect-ratio: 1; filter: none; will-change: transform; }
+    #aba2027 .aba-opening .aba-logo img, #aba2027 .aba-titled-dark .aba-logo img { filter: none; }
+    #aba2027 .aba-trio .aba-logo { --tall: clamp(170px, 19vw, 250px); opacity: 1; }
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
@@ -603,7 +610,7 @@
             <p class="aba-eyebrow aba-caps">The Awards Gala · Sydney 2027</p>
             <h1 id="aba-title">Be there for<br>their <em>moment.</em></h1>
           </div>
-          <span class="aba-award aba-award-lead" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" decoding="async"></span>
+          <span class="aba-award aba-award-lead aba-logo" aria-hidden="true"><img data-spin="0.12" src="media/awards/awards-seal-white.webp" width="400" height="400" alt="" decoding="async"></span>
           <div class="aba-lead-copy">
             <p class="aba-lede">A black tie evening celebrating the clinics, practitioners and leaders doing exceptional work in aesthetics.</p>
             <a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
@@ -627,7 +634,7 @@
       <div class="aba-why-layout">
         <div class="aba-why-copy">
           <p class="aba-eyebrow aba-caps">01 · Your night</p>
-          <div class="aba-titled aba-titled-light"><h2 id="aba-why-title">A night worth<br><em>dressing for.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div>
+          <div class="aba-titled aba-titled-light"><h2 id="aba-why-title">A night worth<br><em>dressing for.</em></h2><span class="aba-award aba-logo" aria-hidden="true"><img data-spin="0.12" src="media/awards/awards-seal-navy.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></span></div>
           <p class="aba-lede">Black tie.<br>Champagne on arrival.</p>
           <div class="aba-copy">
             <p>Red carpet photo moments, a gourmet three-course meal, live entertainment, the formal awards presentation and a networking soirée.</p>
@@ -690,7 +697,7 @@
     <section class="aba-section aba-road" aria-labelledby="aba-road-title">
       
       <div class="aba-wrap aba-road-layout">
-        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · The road to the night</p><div class="aba-titled aba-titled-tall"><h2 id="aba-road-title">The work.<br>The anticipation.<br><em>The moment.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div><p class="aba-copy">The 2027 Awards journey leads to Sydney, where the industry comes together to celebrate.</p></div>
+        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · The road to the night</p><div class="aba-titled aba-titled-tall"><h2 id="aba-road-title">The work.<br>The anticipation.<br><em>The moment.</em></h2><span class="aba-award aba-logo" aria-hidden="true"><img data-spin="0.12" src="media/awards/awards-seal-white.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></span></div><p class="aba-copy">The 2027 Awards journey leads to Sydney, where the industry comes together to celebrate.</p></div>
         <p class="aba-enter"><a class="aba-link" href="https://aestheticbusiness.awardsplatform.com/">Entering? Start your entry before 12 March</a></p>
         <ol class="aba-timeline">
           <li><i aria-hidden="true"></i><div><time datetime="2026-09-01">1 September 2026</time><p class="aba-caps">Entries opened</p></div></li>
@@ -706,7 +713,7 @@
 
     <section class="aba-section aba-gallery" id="aba-night" aria-labelledby="aba-night-title"><span class="aba-dust" aria-hidden="true"></span>
       <div class="aba-wrap">
-        <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><div class="aba-titled aba-titled-dark"><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2><span class="aba-award" aria-hidden="true"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
+        <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><div class="aba-titled aba-titled-dark"><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2><span class="aba-award aba-logo" aria-hidden="true"><img data-spin="0.12" src="media/awards/awards-seal-white.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></span></div></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
         <div class="aba-carousel" data-carousel="Moments from the Awards" role="region" aria-label="Moments from the Awards">
           <div class="aba-slides" id="aba-night-slides">
             <figure class="aba-slide" data-slide data-title="The joy of being here">
@@ -774,7 +781,7 @@
     <div class="aba-wrap"><figure class="aba-winner"><div class="aba-frame"><img src="media/awards/awards-336.jpg" width="1024" height="683" alt="Three friends celebrating with a pink crystal winner trophy" loading="lazy" decoding="async"></div></figure><div class="aba-enquiry-panel">
       <img class="aba-seal" data-spin="0.12" src="media/abm-seal-slate.png" width="98" height="98" alt="Aesthetic Business Masters seal" loading="lazy" decoding="async">
       <p class="aba-eyebrow aba-caps">Aesthetic Business Awards 2027</p>
-      <div class="aba-trio" aria-hidden="true"><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span><span class="aba-award"><img src="media/awards/trophy-piece.png" width="296" height="900" alt="" loading="lazy" decoding="async"></span></div><h2 id="aba-enquiry-title">Save your<br><em>seat.</em></h2>
+      <div class="aba-trio" aria-hidden="true"><span class="aba-award aba-logo"><img data-spin="0.12" src="media/awards/awards-seal-navy.webp" width="400" height="400" alt="" loading="lazy" decoding="async"></span></div><h2 id="aba-enquiry-title">Save your<br><em>seat.</em></h2>
       <p class="aba-copy">Friday 30 April 2027 at Crown Barangaroo, Sydney. Entering the Awards does not include a seat: gala tickets are separate.</p>
       <a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
       <p class="aba-contact">Sponsoring? <a class="aba-link" href="https://aiwithsoulofficial.github.io/abm-sponsors/">See sponsorship</a></p>
@@ -924,7 +931,9 @@
   let queued = false;
   const paint = () => {
     queued = false;
-    for (const el of seals) el.style.transform = `rotate(${(scrollY * parseFloat(el.dataset.spin)).toFixed(2)}deg)`;
+    // each seal sits upright (A at the top) when it is in the middle of the screen, and turns as it moves away
+    const mid = innerHeight / 2;
+    for (const el of seals) { const r = el.getBoundingClientRect(); el.style.transform = `rotate(${((mid - r.top - r.height / 2) * parseFloat(el.dataset.spin)).toFixed(2)}deg)`; }
   };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
   addEventListener('scroll', ask, { passive: true });
