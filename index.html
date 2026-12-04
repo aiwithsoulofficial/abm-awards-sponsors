@@ -647,7 +647,21 @@
     @keyframes aba-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
     #aba2027 .aba-cine-hold { position: absolute; top: 14px; right: 16px; z-index: 3; background: none; border: 0; color: #FFFAF6; font: 11px/1 Montserrat, Arial, sans-serif; letter-spacing: .22em; text-transform: uppercase; padding: 8px 4px; min-height: 36px; text-shadow: 0 1px 8px rgba(0,0,0,.6); cursor: pointer; }
     @media (prefers-reduced-motion: reduce) { #aba2027 .aba-cine-slide img, #aba2027 .aba-cine-slide.is-on .aba-photo-caption { animation: none !important; } }
-</style>
+    #aba2027 .aba-fame { margin-top: clamp(40px, 6vw, 80px); padding-top: clamp(36px, 5vw, 60px); border-top: 1px solid rgba(212,182,180,.3); }
+    #aba2027 .aba-fame-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 32px; margin-bottom: clamp(26px, 4vw, 44px); }
+    #aba2027 .aba-fame-head .aba-eyebrow { margin: 0; }
+    #aba2027 .aba-fame-head h3 { margin: 0; font-size: clamp(30px, 4vw, 46px); line-height: 1.1; color: #FFFAF6; }
+    #aba2027 .aba-fame-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 clamp(24px, 4vw, 56px); }
+    #aba2027 .aba-fame-list li { padding: 22px 0 26px; border-top: 1px solid rgba(212,182,180,.3); }
+    #aba2027 .aba-fame-list p { margin: 0; }
+    #aba2027 .aba-fame-award { font-family: Montserrat, Arial, sans-serif; font-size: 10.5px; letter-spacing: .2em; line-height: 1.6; color: #D4B6B4; min-height: 3.2em; }
+    #aba2027 .aba-fame-name { margin-top: 10px !important; font-family: var(--font-display); font-size: clamp(26px, 2.8vw, 34px); line-height: 1.15; color: #FFFAF6; }
+    #aba2027 .aba-fame-clinic { margin-top: 6px !important; font-family: Montserrat, Arial, sans-serif; font-size: 13px; color: #D8D8DB; }
+    #aba2027 .aba-fame-more { margin: 18px 0 0; font-size: 13px; }
+    #aba2027 .aba-fame-more a { display: inline-block; padding-block: 10px; }
+    @media (max-width: 900px) { #aba2027 .aba-fame-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { #aba2027 .aba-fame-list { grid-template-columns: minmax(0, 1fr); } #aba2027 .aba-fame-award { min-height: 0; } }
+  </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
 </head>
@@ -765,7 +779,7 @@
     <section class="aba-section aba-road" aria-labelledby="aba-road-title">
       
       <div class="aba-wrap aba-road-layout">
-        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · The road to the night</p><div class="aba-titled aba-titled-tall"><h2 id="aba-road-title">The work.<br>The anticipation.<br><em>The moment.</em></h2></div><p class="aba-copy">Entries, judging, then the wait for finalists. It all comes down to one night in Sydney, with the whole industry in the room.</p></div>
+        <div class="aba-road-intro"><p class="aba-eyebrow aba-caps">03 · Join the hall of fame</p><div class="aba-titled aba-titled-tall"><h2 id="aba-road-title">Join the<br>hall of <em>fame.</em></h2></div><p class="aba-copy">Each year the best clinics, nurses, educators and practice managers in Australian aesthetics are named on one stage. Enter your work, wait for the finalists, then hear your name called in Sydney with the whole industry in the room.</p></div>
         <p class="aba-enter"><a class="aba-link" href="https://aestheticbusiness.awardsplatform.com/">Entering? Start your entry before 12 March</a></p>
         <ol class="aba-timeline">
           <li><i aria-hidden="true"></i><div><time datetime="2026-09-01">1 September 2026</time><p class="aba-caps">Entries opened</p></div></li>
@@ -773,6 +787,11 @@
           <li><i aria-hidden="true"></i><div><time datetime="2027-04-02">2 April 2027</time><p class="aba-caps">Finalists revealed</p></div></li>
           <li><i aria-hidden="true"></i><div><time datetime="2027-04-30">Friday 30 April 2027</time><p class="aba-caps">The Awards ceremony</p><p class="aba-venue">Crown Barangaroo Sydney<br>Pearl Ballroom</p></div></li>
         </ol>
+      </div>
+      <div class="aba-wrap aba-fame">
+        <div class="aba-fame-head"><p class="aba-eyebrow aba-caps">The class of 2026</p><h3 id="aba-fame-title">Names already <em>on the wall.</em></h3></div>
+        <ul class="aba-fame-list"><li><p class="aba-fame-award aba-caps">Medical Aesthetic Entrepreneur of the Year</p><p class="aba-fame-name">Malinda Micich</p><p class="aba-fame-clinic">Melbourne Cosmetic Clinic, VIC</p></li><li><p class="aba-fame-award aba-caps">Best Membership Program</p><p class="aba-fame-name">Vanessa Ratcliff</p><p class="aba-fame-clinic">Lux Aesthetics, VIC</p></li><li><p class="aba-fame-award aba-caps">Best Social Media Campaign</p><p class="aba-fame-name">Rima Tenian</p><p class="aba-fame-clinic">Illuminate Skin and Body, NSW</p></li><li><p class="aba-fame-award aba-caps">Medical Practice Manager of the Year</p><p class="aba-fame-name">Allana Carson</p><p class="aba-fame-clinic">Advanced Cosmetics At Salt, NSW</p></li><li><p class="aba-fame-award aba-caps">Educator of the Year</p><p class="aba-fame-name">Liz McGowan</p><p class="aba-fame-clinic">Think Aesthetics, QLD</p></li><li><p class="aba-fame-award aba-caps">Wellness Champion</p><p class="aba-fame-name">Jacinta Curnow</p><p class="aba-fame-clinic">Jacinta Curnow Skin, WA</p></li></ul>
+        <p class="aba-fame-more"><a class="aba-link" href="https://aestheticbusinessmasters.com.au/awards/winners/">See every 2026 winner</a></p>
       </div>
       <div class="aba-cta"><a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a></div>
   </section>
