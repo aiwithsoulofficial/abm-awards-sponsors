@@ -615,6 +615,18 @@
     #aba2027 .aba-join.aba-blend::before, #aba2027 .aba-join.aba-blend::after { content: none; }
     #aba2027 .aba-night-ground { position: relative; }
     #aba2027 .aba-night-ground > .aba-blend-in { position: absolute; left: 0; right: 0; top: 0; height: clamp(160px, 22vw, 280px); z-index: 0; pointer-events: none; background: linear-gradient(#192C3C, rgba(25,44,60,0)); }
+
+    /* no diamonds: pink stardust through the bands, one plain pink line above Save your seat (4 Dec) */
+    #aba2027 .aba-blend .aba-dust, #aba2027 .aba-dusted .aba-dust { z-index: 0; opacity: .9; }
+    #aba2027 .aba-blend-seal { position: relative; z-index: 1; }
+    #aba2027 .aba-join.aba-dusted { display: grid; place-items: center; min-height: clamp(240px, 28vw, 340px); padding: 0; background: linear-gradient(#192C3C, #112E44); overflow: hidden; }
+    #aba2027 .aba-join.aba-line-only { padding-block: 6px 34px; }
+    #aba2027 .aba-bleed figcaption { padding-bottom: 14px; }
+
+    /* the same pink stardust as section 04, through both seal bands (4 Dec) */
+    #aba2027 .aba-blend > .aba-dust, #aba2027 .aba-dusted > .aba-dust { z-index: 0; opacity: .92; background-image: url("media/tex/stardust.svg"), url("media/tex/stardust.svg"); background-size: 600px 900px, 390px 585px; background-position: 0 0, 170px 220px; animation: aba-stardust 46s linear infinite; }
+    #aba2027 .aba-join.aba-blend, #aba2027 .aba-join.aba-dusted { background: linear-gradient(#192C3C, rgba(25,44,60,.55) 30%, rgba(25,44,60,.55) 70%, #192C3C), url("media/tex/gold-dust.jpg") center / cover; }
+    #aba2027 .aba-join.aba-dusted { background: linear-gradient(#192C3C, rgba(25,44,60,.55) 30%, rgba(17,46,68,.55) 70%, #112E44), url("media/tex/gold-dust.jpg") center / cover; }
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
@@ -727,7 +739,7 @@
     </div>
     <div class="aba-cta"><a class="aba-button" href="https://events.humanitix.com/aesthetic-business-awards-2027/tickets"><span>Get your tickets</span><svg class="aba-arrow" viewBox="0 0 34 12" width="34" height="12" aria-hidden="true" focusable="false"><path d="M0 6h32M27 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1"/></svg></a></div>
   </section>
-  <div class="aba-join aba-join-todark aba-blend" aria-hidden="true"><img class="aba-blend-seal" data-spin="0.12" src="media/awards/awards-seal-white.webp?v=2" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
+  <div class="aba-join aba-join-todark aba-blend" aria-hidden="true"><span class="aba-dust"></span><img class="aba-blend-seal" data-spin="0.12" src="media/awards/awards-seal-white.webp?v=2" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
 
   <div class="aba-night-ground"><span class="aba-blend-in" aria-hidden="true"></span>
     <section class="aba-section aba-road" aria-labelledby="aba-road-title">
@@ -806,7 +818,7 @@
     
     
   </div>
-  <div class="aba-join aba-join-torose" aria-hidden="true"><i></i><span class="aba-spark"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M12 0C12.8 7.6 16.4 11.2 24 12 16.4 12.8 12.8 16.4 12 24 11.2 16.4 7.6 12.8 0 12 7.6 11.2 11.2 7.6 12 0Z" fill="currentColor"/></svg></span><i></i></div>
+  <div class="aba-join aba-join-torose aba-dusted" aria-hidden="true"><span class="aba-dust"></span><img class="aba-blend-seal" data-spin="0.12" src="media/awards/awards-seal-white.webp?v=2" width="400" height="400" alt="" loading="lazy" decoding="async"></div>
 
   
 
@@ -817,7 +829,7 @@
     <figcaption class="aba-wrap"><p class="aba-caps">The details</p><p class="aba-bleed-line">Pink, crystal and <em>champagne.</em></p></figcaption>
   </figure>
 
-  <div class="aba-join aba-join-open" aria-hidden="true"><i></i><span class="aba-spark"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path d="M12 0C12.8 7.6 16.4 11.2 24 12 16.4 12.8 12.8 16.4 12 24 11.2 16.4 7.6 12.8 0 12 7.6 11.2 11.2 7.6 12 0Z" fill="currentColor"/></svg></span><i></i></div>
+  <div class="aba-join aba-join-open aba-line-only" aria-hidden="true"><i></i></div>
   <section class="aba-section aba-enquiry aba-tex aba-curtained" id="aba-enquiry" aria-labelledby="aba-enquiry-title"><span class="aba-drape aba-drape-left" aria-hidden="true"></span><span class="aba-drape aba-drape-right" aria-hidden="true"></span><span class="aba-dust" aria-hidden="true"></span>
     <div class="aba-wrap"><figure class="aba-winner"><div class="aba-frame"><img src="media/awards/awards-336.jpg" width="1024" height="683" alt="Three friends celebrating with a pink crystal winner trophy" loading="lazy" decoding="async"></div></figure><div class="aba-enquiry-panel">
       
