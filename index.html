@@ -627,6 +627,26 @@
     #aba2027 .aba-blend > .aba-dust, #aba2027 .aba-dusted > .aba-dust { z-index: 0; opacity: .92; background-image: url("media/tex/stardust.svg"), url("media/tex/stardust.svg"); background-size: 600px 900px, 390px 585px; background-position: 0 0, 170px 220px; animation: aba-stardust 46s linear infinite; }
     #aba2027 .aba-join.aba-blend, #aba2027 .aba-join.aba-dusted { background: linear-gradient(#192C3C, rgba(25,44,60,.55) 30%, rgba(25,44,60,.55) 70%, #192C3C), url("media/tex/gold-dust.jpg") center / cover; }
     #aba2027 .aba-join.aba-dusted { background: linear-gradient(#192C3C, rgba(25,44,60,.55) 30%, rgba(17,46,68,.55) 70%, #112E44), url("media/tex/gold-dust.jpg") center / cover; }
+
+    /* 04 gallery: cinematic slideshow, crossfade every 3s with slow drift, loops (4 Dec) */
+    #aba2027 .aba-cine { position: relative; }
+    #aba2027 .aba-cine .aba-slides { position: relative; aspect-ratio: 3 / 2; min-height: 0 !important; overflow: hidden; background: #0b1a28; border: 1px solid rgba(255,250,246,.22); outline: 1px solid rgba(212,182,180,.28); outline-offset: 7px; box-shadow: 0 34px 80px rgba(3,12,22,.55); }
+    @media (max-width: 700px) { #aba2027 .aba-cine .aba-slides { aspect-ratio: 4 / 5; } }
+    #aba2027 .aba-cine-slide { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1.4s ease; }
+    #aba2027 .aba-cine-slide.is-on { opacity: 1; z-index: 2; }
+    #aba2027 .aba-cine-slide.is-out { opacity: 0; z-index: 1; }
+    #aba2027 .aba-cine-slide .aba-photo-stage { position: absolute; inset: 0; margin: 0; padding: 0; border: 0; background: none; box-shadow: none; overflow: hidden; }
+    #aba2027 .aba-cine-slide .aba-photo-stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 52%, rgba(6,18,30,.78)); pointer-events: none; }
+    #aba2027 .aba-cine-slide img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; transform: scale(1.04); will-change: transform; }
+    #aba2027 .aba-cine-slide.is-on img, #aba2027 .aba-cine-slide.is-out img { animation: aba-drift 4.6s cubic-bezier(.25,.6,.35,1) forwards; }
+    @keyframes aba-drift { from { transform: scale(1.04) translate(0, 0); } to { transform: scale(1.15) translate(var(--kx, 0), var(--ky, 0)); } }
+    #aba2027 .aba-cine-slide .aba-photo-caption { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; margin: 0; padding: clamp(18px, 3vw, 34px); color: #FFFAF6; border: 0; }
+    #aba2027 .aba-cine-slide .aba-photo-caption h3 { margin: 0 0 6px; color: #FFFAF6; font-size: clamp(24px, 3.2vw, 36px); }
+    #aba2027 .aba-cine-slide .aba-photo-caption p { margin: 0; color: #E7CFCB; font-family: Montserrat, Arial, sans-serif; font-size: 14px; letter-spacing: .04em; }
+    #aba2027 .aba-cine-slide.is-on .aba-photo-caption { animation: aba-rise 1.6s ease both; }
+    @keyframes aba-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    #aba2027 .aba-cine-hold { position: absolute; top: 14px; right: 16px; z-index: 3; background: none; border: 0; color: #FFFAF6; font: 11px/1 Montserrat, Arial, sans-serif; letter-spacing: .22em; text-transform: uppercase; padding: 8px 4px; min-height: 36px; text-shadow: 0 1px 8px rgba(0,0,0,.6); cursor: pointer; }
+    @media (prefers-reduced-motion: reduce) { #aba2027 .aba-cine-slide img, #aba2027 .aba-cine-slide.is-on .aba-photo-caption { animation: none !important; } }
 </style>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
@@ -767,47 +787,46 @@
           <figcaption><span class="aba-pull-name">Jessica O&rsquo;Sullivan</span><span class="aba-caps">Skinsational Cosmetic Nursing Clinic, Wangaratta</span><span class="aba-caps">Best Clinic Culture and Best Event, 2026</span></figcaption>
         </figure>
         <div class="aba-heading-row"><div><p class="aba-eyebrow aba-caps">04 · The night itself</p><div class="aba-titled aba-titled-dark"><h2 id="aba-night-title">You can feel<br>what it <em>means.</em></h2></div></div><p class="aba-copy">Black tie. A name called from the stage. From a past Awards night.</p></div>
-        <div class="aba-carousel" data-carousel="Moments from the Awards" role="region" aria-label="Moments from the Awards">
+        <div class="aba-cine" role="region" aria-roledescription="slideshow" aria-label="Moments from the Awards">
           <div class="aba-slides" id="aba-night-slides">
-            <figure class="aba-slide" data-slide data-title="The joy of being here">
-              <div class="aba-photo-stage"><img src="media/awards/awards-155.jpg" width="1024" height="683" alt="Three guests laughing together in front of the Awards balloon arch" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="The joy of being here">
+              <div class="aba-photo-stage"><img src="media/awards/awards-155.jpg" width="1024" height="683" alt="Three guests laughing together in front of the Awards balloon arch" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>The joy of being here.</h3><p>Arrivals at the arch.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="A glass raised">
-              <div class="aba-photo-stage"><img src="media/awards/awards-129.jpg" width="1024" height="683" alt="Two guests clinking champagne glasses at the Awards arch" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="A glass raised">
+              <div class="aba-photo-stage"><img src="media/awards/awards-129.jpg" width="1024" height="683" alt="Two guests clinking champagne glasses at the Awards arch" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>A glass raised.</h3><p>A toast before the room opens.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="Names on stage">
-              <div class="aba-photo-stage"><img src="media/awards/awards-314.jpg" width="1024" height="683" alt="Presenters standing together on the Awards stage" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="Names on stage">
+              <div class="aba-photo-stage"><img src="media/awards/awards-314.jpg" width="1024" height="683" alt="Presenters standing together on the Awards stage" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>Names on stage.</h3><p>The presentation, under the chandeliers.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="A room listening">
-              <div class="aba-photo-stage"><img src="media/awards/awards-306.jpg" width="1024" height="683" alt="A speaker at the lectern with the seated gala audience looking on" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="A room listening">
+              <div class="aba-photo-stage"><img src="media/awards/awards-306.jpg" width="1024" height="683" alt="A speaker at the lectern with the seated gala audience looking on" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>A room listening.</h3><p>Every table turned to the stage.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="Conversations worth having">
-              <div class="aba-photo-stage"><img src="media/awards/awards-498.jpg" width="1024" height="683" alt="Three guests talking around a cocktail table" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="Conversations worth having">
+              <div class="aba-photo-stage"><img src="media/awards/awards-498.jpg" width="1024" height="683" alt="Three guests talking around a cocktail table" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>Conversations worth having.</h3><p>Time with peers, away from the clinic.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="The people in the room">
-              <div class="aba-photo-stage"><img src="media/awards/awards-500.jpg" width="1024" height="683" alt="Guests in evening wear greeting each other before the ceremony" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="The people in the room">
+              <div class="aba-photo-stage"><img src="media/awards/awards-500.jpg" width="1024" height="683" alt="Guests in evening wear greeting each other before the ceremony" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>The people in the room.</h3><p>Black tie and familiar faces.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="Before the doors">
-              <div class="aba-photo-stage"><img src="media/awards/awards-491.jpg" width="1024" height="683" alt="A guest smiling over their shoulder during drinks" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="Before the doors">
+              <div class="aba-photo-stage"><img src="media/awards/awards-491.jpg" width="1024" height="683" alt="A guest smiling over their shoulder during drinks" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>Before the doors.</h3><p>Drinks, flowers, catching up.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="An evening to remember">
-              <div class="aba-photo-stage"><img src="media/awards/awards-122.jpg" width="1024" height="1536" alt="Two smiling guests in evening wear on the arrival plinth" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="An evening to remember">
+              <div class="aba-photo-stage"><img src="media/awards/awards-122.jpg" width="1024" height="1536" alt="Two smiling guests in evening wear on the arrival plinth" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>An evening to remember.</h3><p>Dressed for it.</p></figcaption>
             </figure>
-            <figure class="aba-slide" data-slide data-title="Every kind of glamour">
-              <div class="aba-photo-stage"><img src="media/awards/awards-72.jpg" width="1024" height="1536" alt="A guest in a patterned gown laughing at the arrival arch" loading="lazy" decoding="async"></div>
+            <figure class="aba-cine-slide" data-title="Every kind of glamour">
+              <div class="aba-photo-stage"><img src="media/awards/awards-72.jpg" width="1024" height="1536" alt="A guest in a patterned gown laughing at the arrival arch" decoding="async"></div>
               <figcaption class="aba-photo-caption"><h3>Every kind of glamour.</h3><p>Their night, their way.</p></figcaption>
             </figure>
           </div>
-          <div class="aba-controls" data-controls hidden><span class="aba-controls-label aba-caps">From the Awards archive</span><div class="aba-controls-actions"><button class="aba-control" type="button" data-prev aria-label="Previous Awards photograph" aria-controls="aba-night-slides">←</button><span class="aba-count" data-count aria-hidden="true">01 / 09</span><button class="aba-control" type="button" data-next aria-label="Next Awards photograph" aria-controls="aba-night-slides">→</button></div></div>
-          <p class="aba-sr" data-status role="status" aria-atomic="true"></p>
+          <button class="aba-cine-hold aba-caps" type="button" aria-pressed="false">Pause</button>
         </div>
         <p class="aba-gallery-note">Photography from a previous Awards celebration. The 2027 ceremony will be held at Crown Barangaroo Sydney.</p>
       </div>
@@ -1006,6 +1025,27 @@
   if (!box) return;
   new MutationObserver(() => vids.forEach(v => { if (v.closest('[data-slide]').hidden) v.pause(); })).observe(box, { subtree: true, attributes: true, attributeFilter: ['hidden'] });
   if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) vids.forEach(v => v.pause()); })).observe(box);
+})();
+
+(() => {
+  /* 04 gallery: cinematic slideshow, 3 seconds per photograph, loops */
+  const cine = document.querySelector('#aba2027 .aba-cine');
+  if (!cine) return;
+  const slides = [...cine.querySelectorAll('.aba-cine-slide')], hold = cine.querySelector('.aba-cine-hold');
+  const moves = [['-3%','-2%'],['3%','-1.5%'],['-2%','2%'],['2.5%','2%'],['0%','-3%'],['-3%','1%']];
+  slides.forEach((s, n) => { s.style.setProperty('--kx', moves[n % moves.length][0]); s.style.setProperty('--ky', moves[n % moves.length][1]); s.setAttribute('aria-hidden', 'true'); });
+  let at = 0, timer = null, paused = false, inView = false;
+  const show = next => {
+    const was = slides[at]; at = (next + slides.length) % slides.length; const now = slides[at];
+    if (was !== now) { was.classList.remove('is-on'); was.classList.add('is-out'); was.setAttribute('aria-hidden', 'true'); setTimeout(() => was.classList.remove('is-out'), 1500); }
+    now.classList.remove('is-out'); void now.offsetWidth; now.classList.add('is-on'); now.removeAttribute('aria-hidden');
+  };
+  const run = () => { clearInterval(timer); timer = null; if (inView && !paused && !document.hidden) timer = setInterval(() => show(at + 1), 3000); };
+  show(0);
+  hold.addEventListener('click', () => { paused = !paused; hold.textContent = paused ? 'Play' : 'Pause'; hold.setAttribute('aria-pressed', String(paused)); run(); });
+  document.addEventListener('visibilitychange', run);
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => { inView = es[0].isIntersecting; run(); }, { threshold: .25 }).observe(cine);
+  else { inView = true; run(); }
 })();
 </script>
 </body>
